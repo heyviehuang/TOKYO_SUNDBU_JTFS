@@ -1,0 +1,28 @@
+TOKYO SUNDBU Static Archive v01 - Capture Audit
+HAR entries: 821
+First-party unique saved response bodies: 195
+HTML pages: 8
+
+Saved MIME counts:
+  application/font-woff2: 3
+  application/javascript: 31
+  application/octet-stream: 1
+  image/jpeg: 9
+  image/webp: 81
+  text/css: 62
+  text/html: 8
+
+Captured HTML pages:
+  2027-new-year-reservation/index.html | title=2027東京純豆腐春節訂位資訊 | rewritten refs=83
+  index.html | title=東京純豆腐｜日本豆腐鍋第一品牌 | rewritten refs=106
+  main-menu/index.html | title=美味菜單｜東京純豆腐 - 日本豆腐鍋第一品牌 | rewritten refs=126
+  menu_catagories/index.html | title=美味菜色｜東京純豆腐 - 日本豆腐鍋第一品牌 | rewritten refs=83
+  news/index.html | title=最新消息｜東京純豆腐 - 日本豆腐鍋第一品牌 | rewritten refs=106
+  store/index.html | title=門市資訊｜東京純豆腐 - 日本豆腐鍋第一品牌 | rewritten refs=91
+  tom-yum-shrimp-tofu/index.html | title=東京純豆腐限定新品「冬蔭鮮蝦純豆腐」! 線上冬日暖心滋味 | rewritten refs=79
+  winter-hot-pot/index.html | title=【期間限定】冬味旬鍋｜麻油暖香 X 微辣回甘，冬日溫補豆腐鍋首選 | rewritten refs=84
+
+CSS local URL rewrites: 33
+
+Requested paths without saved bodies:
+  2027-new-year-menu/index.html | statuses=[200]
